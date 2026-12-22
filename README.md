@@ -104,6 +104,12 @@ Przy zakupie kieruj się **listą drukarek w ofercie**, a nie samym numerem wkł
 - Parsowanie HTML jest dopasowane do firmware 1.21 HL-1210W. Inne modele i wersje firmware
   mogą wymagać poprawek w `brother_ews.py`.
 
+## Licencja
+
+[MIT](LICENSE): możesz swobodnie używać, kopiować, zmieniać i rozpowszechniać kod,
+pod warunkiem zachowania informacji o licencji. Oprogramowanie jest udostępniane
+„tak jak jest”, bez żadnych gwarancji.
+
 ## Zastrzeżenie
 
 Projekt nie jest powiązany z Brother Industries, Ltd. „Brother” i nazwy modeli są
